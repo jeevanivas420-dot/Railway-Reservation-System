@@ -88,7 +88,8 @@ Demonstrate the logic of an algorithm.
 
 Describe the steps performed in a UML use case.
 
-<img width="508" height="680" alt="image" src="https://github.com/user-attachments/assets/16702594-1188-4e4d-b0b9-d620556493f9" />
+<img width="820" height="753" alt="image" src="https://github.com/user-attachments/assets/b72251c0-36cb-4de2-ac41-c2665d95fa96" />
+
 
 
 # SEQUENCE DIAGRAM
